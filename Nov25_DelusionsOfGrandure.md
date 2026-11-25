@@ -32,10 +32,10 @@ I think I would want a few more steps, because the vast majority of pages in my 
 
 I manually made a csv of the pages that the relevant info is on. It is like this
 
-``
+```
 File_name,year,Mens_debts,Goods_Remaining,Goods_Traded
 B-239-d-1,1689,5-10,11,12-13
-``
+```
 etc. This tells me where each year's records of e.g. Goods Traded can be found.
 
 I thought about how I would even start figuring out how to use that table to only OCR the relevant pages. Maybe it would be a lot different from this, but I just tried mapping out each individual problem I'd have to figure out.
