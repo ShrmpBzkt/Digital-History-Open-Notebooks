@@ -40,7 +40,7 @@ etc. This tells me where each year's records of e.g. Goods Traded can be found.
 
 I thought about how I would even start figuring out how to use that table to only OCR the relevant pages. Maybe it would be a lot different from this, but I just tried mapping out each individual problem I'd have to figure out.
 
-```
+
 	- for pdf file in FOLDER
 		- Split up PDF into individual pages named FILENAME_1 (1,2,3,4 for page number)
 			- convert individual pages to PNG/JPG
@@ -55,7 +55,7 @@ I thought about how I would even start figuring out how to use that table to onl
 							- magic?
 						- return text
 							- append to relevant COLUMN_HEADER.md file
-```
+							
 That was enough to scratch the itch. I do not actually want to figure this out. Too much.
 
 
